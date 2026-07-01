@@ -1,0 +1,17 @@
+@font-face{
+    font-family: 'Aman';
+    src:url(./Pasajero-Aman.otf);
+}
+*{
+    font-family: Aman;
+    font-size: 100px;
+ }
+ #A{
+    position:relative;
+ }
+ #dash{
+    position:absolute;
+    top:-60px;
+    left:16px;
+    display: block;
+ }
